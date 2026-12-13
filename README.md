@@ -45,6 +45,7 @@ A template gives you a finished website to start from: pick one, put in your own
 
 ## Business and landing pages
 
+- [Bramblecut](https://github.com/dreamr-design/farm-csa-nuxt) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
 - [Cacao Kit](https://github.com/johannschopplich/cacao-kit-frontend) - Multilingual site whose pages are assembled from content blocks in a headless Kirby CMS.
 - [Nuxt Mkdirs](https://github.com/PBHAHAHA/Nuxt_Mkdirs) - Directory site for listing tools or links, with three home layouts and paid submissions.
 - [Nuxt SaaS Template](https://github.com/nuxt-ui-templates/saas) - SaaS site with landing, pricing, docs, blog and changelog pages, built with Nuxt UI.
