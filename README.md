@@ -48,6 +48,7 @@ A template gives you a finished website to start from: pick one, put in your own
 - [Bramblecut](https://github.com/dreamr-design/bramblecut-nuxt) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
 - [Brasswick](https://github.com/dreamr-design/brasswick-nuxt) - A specialty coffee roaster.
 - [Cacao Kit](https://github.com/johannschopplich/cacao-kit-frontend) - Multilingual site whose pages are assembled from content blocks in a headless Kirby CMS.
+- [Merrow](https://github.com/dreamr-design/merrow-nuxt) - A luxury real estate brokerage: listings, services, fees.
 - [Nuxt Mkdirs](https://github.com/PBHAHAHA/Nuxt_Mkdirs) - Directory site for listing tools or links, with three home layouts and paid submissions.
 - [Nuxt SaaS Template](https://github.com/nuxt-ui-templates/saas) - SaaS site with landing, pricing, docs, blog and changelog pages, built with Nuxt UI.
 - [NuxtPro](https://github.com/PennyJoly/NuxtPro) - Multilingual SaaS site with a blog, a roadmap, Google sign-in and several payment providers.
@@ -68,7 +69,9 @@ A template gives you a finished website to start from: pick one, put in your own
 
 ## Shops
 
+- [Anther](https://github.com/dreamr-design/anther-nuxt) - An editorial flower studio: weekly subscriptions, events, and workshops.
 - [Nitrogen](https://github.com/rylanharper/nitrogen) - Headless Shopify storefront with collection filters, search, a cart and customer accounts.
+- [Sublevel](https://github.com/dreamr-design/sublevel-nuxt) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
