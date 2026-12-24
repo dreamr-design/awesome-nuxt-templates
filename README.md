@@ -53,6 +53,7 @@ A template gives you a finished website to start from: pick one, put in your own
 - [Nuxt SaaS Template](https://github.com/nuxt-ui-templates/saas) - SaaS site with landing, pricing, docs, blog and changelog pages, built with Nuxt UI.
 - [NuxtPro](https://github.com/PennyJoly/NuxtPro) - Multilingual SaaS site with a blog, a roadmap, Google sign-in and several payment providers.
 - [Nuxtship](https://github.com/Gr33nW33n/nuxtship-template) - Startup site with home, pricing, about and contact pages, adapted from Astroship.
+- [Otterlight](https://github.com/dreamr-design/otterlight-nuxt) - A modern dental clinic: calm, friendly, treatment plans.
 - [Quick Conf](https://github.com/toddeTV/quick-conf) - Conference or meetup site with speakers, talks, tickets and a schedule view for venue screens.
 
 ## Documentation
