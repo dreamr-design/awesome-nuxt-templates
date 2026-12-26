@@ -55,6 +55,7 @@ A template gives you a finished website to start from: pick one, put in your own
 - [Nuxtship](https://github.com/Gr33nW33n/nuxtship-template) - Startup site with home, pricing, about and contact pages, adapted from Astroship.
 - [Otterlight](https://github.com/dreamr-design/otterlight-nuxt) - A modern dental clinic: calm, friendly, treatment plans.
 - [Quick Conf](https://github.com/toddeTV/quick-conf) - Conference or meetup site with speakers, talks, tickets and a schedule view for venue screens.
+- [Surgehall](https://github.com/dreamr-design/surgehall-nuxt) - A high-energy fitness studio: classes, coaching, memberships.
 
 ## Documentation
 
